@@ -7,3 +7,5 @@ Geht durch die Ordner und Unterordner im definierten "MainFolder" mit einer reku
 
 Schreibt nur eine Zusammenfassung der Resultate in ein FileSummary.txt file
 Output wurde für AFS_Dynamic_mapUrgeschichteRelaunch.aprx manuell überprüft und die Resultate stimmen überrein.(Alle Layer die Beschriftungen mit VBScript haben sind gelistet) Es wurden keine weggelassen und keine extra hinzugefügt.
+
+Test for readme branch changes
