@@ -1,0 +1,175 @@
+Total haben 18 APRX Files VBScripts mit labelVisibility = True
+Alle .aprx Files die im Ordner "old" liegen wurden ignoriert. Zusätzlich auch alle MapAFS Projekte da diese im 2027 auf QGIS migriert werden
+{
+    "AFB_Dynamic_ABISEditor4Viewer_LayerIds.aprx": [
+        "Arealüberbauungen"
+    ],
+    "AFB_Dynamic_ABISEditor_LayerIds.aprx": [
+        "Arealüberbauungen"
+    ],
+    "AFB_Dynamic_ABISViewer_LayerIds.aprx": [
+        "Adressen",
+        "Baurechtsgrundstücke",
+        "Beschriftungstext für Hochwasserangabe",
+        "Freiflächenziffer",
+        "Grundwassermächtigkeit",
+        "Höhenlinien Beschriftungen 10m < 2'500",
+        "Hochhausgebiete",
+        "Hochhausgebiete",
+        "Hochhausgebiete",
+        "Isohypsen Hochwasserstand",
+        "ISOS-Baugruppen nach Erhaltungsziel",
+        "ISOS-Baugruppen nach Erhaltungsziel",
+        "ISOS-Baugruppen nach Erhaltungsziel",
+        "ISOS-Einzelelemente linear",
+        "ISOS-Einzelelemente linear",
+        "ISOS-Einzelelemente linear",
+        "ISOS-Einzelelemente linear",
+        "ISOS-Einzelelemente mit Erhaltungsziel A",
+        "ISOS-Einzelelemente mit Erhaltungsziel A",
+        "ISOS-Einzelelemente mit Erhaltungsziel A",
+        "ISOS-Einzelelemente mit Erhaltungsziel A",
+        "ISOS-Gebiete und Umgebungszonen nach Erhaltungsziel",
+        "ISOS-Gebiete und Umgebungszonen nach Erhaltungsziel",
+        "ISOS-Gebiete und Umgebungszonen nach Erhaltungsziel",
+        "ISOS-Gebiete und Umgebungszonen nach Erhaltungsziel",
+        "ISOS-Hinweise",
+        "ISOS-Hinweise",
+        "ISOS-Hinweise",
+        "ISOS-Hinweise",
+        "ISOS-Hinweise",
+        "ISOS-Hinweise",
+        "ISOS-Hinweise",
+        "ISOS-Hinweise",
+        "ISOS-Hinweise linear",
+        "ISOS-Hinweise linear",
+        "ISOS-Hinweise linear",
+        "ISOS-Hinweise linear",
+        "ISOS Ortsbilder Stadtteile",
+        "ISOS Ortsbilder Stadtteile",
+        "ISOS Ortsbilder Stadtteile",
+        "ISOS Ortsbilder Stadtteile",
+        "Liegenschaften",
+        "Lineare Bestimmungen",
+        "Objekt Schutzanordnungen",
+        "Parkplatz-Reduktionsgebiete (2010)",
+        "AfB-Gebiete",
+        "Strassenlärmimmissionen (Wohnen)",
+        "Quartiererhaltungszonen",
+        "Quartiererhaltungszonen",
+        "Störfallvorsorge",
+        "Statistische Zonen",
+        "Stauwehr",
+        "Strassenlärmimmissionen (Betrieb)",
+        "Strassennamen",
+        "Wohnanteil",
+        "Zonen"
+    ],
+    "AFS_Cached_Uebersichtsplan.aprx": [
+        "Adresse",
+        "Adresse (umliegende Gemeinden)",
+        "Flurnamen",
+        "Grundstücksnummer",
+        "Grundstücksnummer (umliegende Gemeinden)",
+        "Objektnamen",
+        "Strassenname",
+        "Strassenname (umliegende Gemeinden)"
+    ],
+    "AFS_Dynamic_mapBewertung.aprx": [
+        "Objektnamen",
+        "Strassenname"
+    ],
+    "AFS_Dynamic_mapDenkmalpflege.aprx": [
+        "Adressen",
+        "Arch_Einzelfunde",
+        "Arch_Objekte",
+        "Arch_Objektflächen",
+        "Arch_Zonen",
+        "Arch_Zonen",
+        "Arch_Zonen",
+        "Arch_Zonen",
+        "BZO.Freiflächenziffer",
+        "BZO.WAP Grenzen",
+        "BZO.Zonen",
+        "DP_Objekte",
+        "DP_Objekte",
+        "DP_Objekte",
+        "Gartendenkmalpflege",
+        "Gartendenkmalpflege"
+    ],
+    "AFS_Dynamic_mapGeofoto.aprx": [
+        "Adresse",
+        "Flurnamen",
+        "Objektnamen",
+        "Strassenname"
+    ],
+    "AFS_Dynamic_mapGeschossnutzung.aprx": [
+        "Gebäude aus Bodenbedeckung",
+        "Gebäudenummer",
+        "Hausnummer Label",
+        "Liegenschaften: Labels",
+        "Projektierte Hausnummer",
+        "Strassennamen"
+    ],
+    "AFS_Dynamic_mapUrgeschichteRelaunch.aprx": [
+        "Gemeinden",
+        "Gemeinden Kanton ZH",
+        "Urgeschichtliche Objekte"
+    ],
+    "AFS_Dynamic_QuartierplanTools.aprx": [
+        "QuartierplanPerimeter"
+    ],
+    "DAV_Dynamic_mapEBF.aprx": [
+        "Bus-/Tramhaltestelle",
+        "Fussgaengerstreifen",
+        "LichtSignalAnlagen",
+        "StatistischeZonen",
+        "Warteraeume"
+    ],
+    "DAV_Dynamic_mapVPM.aprx": [
+        "Adressen",
+        "BK_BAUSTELLENVIEW",
+        "Statistische Zonen"
+    ],
+    "TAZ_Dynamic_Bauprojekt_Print.aprx": [
+        "0",
+        "1",
+        "11",
+        "12",
+        "13",
+        "14",
+        "14",
+        "20",
+        "21",
+        "22",
+        "31",
+        "32",
+        "33",
+        "41",
+        "51",
+        "52"
+    ],
+    "TAZ_Dynamic_KMS_ReportObjektfaktenblatt.aprx": [
+        "TAZ_KMS_SP.VIEW_KUBA_FLAECHEN",
+        "TAZ_KMS_SP.VIEW_KUBA_FLAECHEN",
+        "TAZ_KMS_SP.VIEW_KUBA_LINIEN",
+        "TAZ_KMS_SP.VIEW_KUBA_LINIEN"
+    ],
+    "TAZ_Dynamic_KMS_ReportUeberwachung.aprx": [
+        "TAZ_KMS_SP.VIEW_INSPEKTIONEN_GEOM_CENTROID"
+    ],
+    "TAZ_Dynamic_Veranstaltung_Report.aprx": [
+        "TBL_BAUPROJEKT"
+    ],
+    "TAZ_Dynamic_Wanderwegtafeln_Report.aprx": [
+        "Beschilderung"
+    ],
+    "TAZ_Dynamic_WHAuftrag_Print.aprx": [
+        "31",
+        "32",
+        "33",
+        "41",
+        "51",
+        "52"
+    ]
+}
