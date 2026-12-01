@@ -2,6 +2,7 @@
 VB Scripts werden in ArcGis Pro Projekten nicht mehr unterstützt. Repository wird gebraucht um durch die Ordner zu gehen und alle layers zu finden in Projekten welche VB Scripts verwenden.
 
 VB_Functions.py: filereader Funktion welche eine .aprx Datein öffnet und den Inhalt liest
+
 VBScripts.ipynb: Notebook welches die funktion called und das Output file schreibt.
 
  Code im moment:
