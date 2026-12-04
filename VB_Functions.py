@@ -7,15 +7,16 @@ from pathlib import Path
 #Python Functions for VB scripts
 def filereader(aprxFile,files_with_VBScript):
 
-    aprxPath = Path(aprxFile) #Get the Path of the aprx file
+    aprxPath = Path(aprxFile) #Definiert das path element für das aprx file
 
-    list_of_xmlfiles_withVBS = [] #Setzt liste an xml files zurück die in das Dictionary geschrieben werden
+    list_of_xmlfiles_withVBS = [] #Setzt liste an xml files zurück die in das Dictionary geschrieben werden 
+    #(Die files für die layers sind immer .xml auch wenn sie in neueren Versionen im json Format geschrieben werden)
 
-    with zip.ZipFile(aprxPath, "r") as unzipped_aprx: #ZipFile kann auch .aprx "unzippen" und die Ordnerstruktur öffnen
-            with unzipped_aprx.open('DocumentInfo.xml') as documentInfo: #DocumentInfo.XML lesen um die Versionsnummer zu finden (Ab mind. 3.0 sind die Layer files JSON vorher XML)       
+    with zip.ZipFile(aprxPath, "r") as unzipped_aprx: #ZipFile kann auch .aprx "unzippen" und die Ordnerstruktur öffnen muss also nicht umbenannt werden
+            with unzipped_aprx.open('DocumentInfo.xml') as documentInfo: #DocumentInfo.XML lesen um die Versionsnummer zu finden   
                 docuinfo = ET.parse(documentInfo)
                 rootdocuinfo = docuinfo.getroot()
-                versionnumber = rootdocuinfo.find('Version') #Versionsnummer definieren
+                versionnumber = rootdocuinfo.find('Version') #Versionsnummer definieren (Ab mind. 3.0 sind die Layer files JSON vorher XML)
 
                 try: #Try block falls keine Versionsnummer gefunden wird
                     if versionnumber is not None:
@@ -42,7 +43,7 @@ def filereader(aprxFile,files_with_VBScript):
                                     except Exception: 
                                         traceback.print_exc()
                                     
-                        else: #Version ist mindestens 3.0 Heisst layers sind JSON files
+                        else: #Version ist mindestens 3.0 Heisst layers sind JSON files (aber immernoch .xml)
         
                             #JSON SECTION Achtung die Attribute heissen jenachdem anders zb LabelVisibility in XML aber labelVisibility in JSON
                             for filename in unzipped_aprx.namelist(): # geht durch die files im zip ordner
@@ -62,7 +63,7 @@ def filereader(aprxFile,files_with_VBScript):
                                                         
                                                         if visibility_value == True:  # Falls VBScript gefunden wurde, wird geprüft, ob die Sichtbarkeit der Beschriftung auf True gesetzt ist
                                                             list_of_xmlfiles_withVBS.append(file_json["name"])   # (da der Schlüssel zwar normalerweise bei False weggelassen wird, aber dennoch explizit auf False gesetzt sein könnte).
-                                                            files_with_VBScript[aprxFile.name] = list_of_xmlfiles_withVBS
+                                                            files_with_VBScript[aprxFile.name] = list_of_xmlfiles_withVBS #Schreibt die layers in das Dictionary
                                                         else: pass
                                                     else: pass
                                             else: pass
