@@ -121,21 +121,23 @@ Alle .aprx Files die im Ordner "old" liegen wurden ignoriert. Zusätzlich auch a
         "52"
     ]
 }
-AFB_Dynamic_ABISEditor4Viewer_LayerIds.aprx
-AFB_Dynamic_ABISEditor_LayerIds.aprx
-AFB_Dynamic_ABISViewer_LayerIds.aprx
-AFS_Cached_Uebersichtsplan.aprx
-AFS_Dynamic_mapBewertung.aprx
-AFS_Dynamic_mapDenkmalpflege.aprx
-AFS_Dynamic_mapGeofoto.aprx
-AFS_Dynamic_mapGeschossnutzung.aprx
-AFS_Dynamic_mapUrgeschichteRelaunch.aprx
-AFS_Dynamic_QuartierplanTools.aprx
-DAV_Dynamic_mapEBF.aprx
-DAV_Dynamic_mapVPM.aprx
-TAZ_Dynamic_Bauprojekt_Print.aprx
-TAZ_Dynamic_KMS_ReportObjektfaktenblatt.aprx
-TAZ_Dynamic_KMS_ReportUeberwachung.aprx
-TAZ_Dynamic_Veranstaltung_Report.aprx
-TAZ_Dynamic_Wanderwegtafeln_Report.aprx
-TAZ_Dynamic_WHAuftrag_Print.aprx
+AprxFile: Anzahl Layers
+AFB_Dynamic_ABISEditor4Viewer_LayerIds.aprx: 1
+AFB_Dynamic_ABISEditor_LayerIds.aprx: 1
+AFB_Dynamic_ABISViewer_LayerIds.aprx: 4
+AFS_Cached_Uebersichtsplan.aprx: 8
+AFS_Dynamic_mapBewertung.aprx: 2
+AFS_Dynamic_mapDenkmalpflege.aprx: 16
+AFS_Dynamic_mapGeofoto.aprx: 4
+AFS_Dynamic_mapGeschossnutzung.aprx: 6
+AFS_Dynamic_mapUrgeschichteRelaunch.aprx: 3
+AFS_Dynamic_QuartierplanTools.aprx: 1
+DAV_Dynamic_mapEBF.aprx: 5
+DAV_Dynamic_mapVPM.aprx: 3
+TAZ_Dynamic_Bauprojekt_Print.aprx: 16
+TAZ_Dynamic_KMS_ReportObjektfaktenblatt.aprx: 4
+TAZ_Dynamic_KMS_ReportUeberwachung.aprx: 1
+TAZ_Dynamic_Veranstaltung_Report.aprx: 1
+TAZ_Dynamic_Wanderwegtafeln_Report.aprx: 1
+TAZ_Dynamic_WHAuftrag_Print.aprx: 6
+Total Layers: 83
